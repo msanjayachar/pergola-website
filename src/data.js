@@ -411,16 +411,22 @@ export const heroSlides = [
     image: "/images/work/glass-patio-pergola.jpg",
     title: "Redefine Your Outdoor Experience",
     text: "From pergolas to lattice and custom structures, we create functional, elegant spaces that enhance your lifestyle.",
+    mobileTitle: "Outdoor spaces, reimagined.",
+    mobileText: "Custom pergolas and structures, built for better living.",
   },
   {
     image: "/images/work/brick-glass-canopy.jpg",
     title: "Design. Fabricate. Inspire.",
     text: "Premium pergolas, CNC screens, and outdoor fabrication crafted for Bangalore homes, terraces, and landscapes.",
+    mobileTitle: "Design. Build. Enjoy.",
+    mobileText: "Premium pergolas and screens, made for Bangalore homes.",
   },
   {
     image: "/images/work/led-louver-terrace.jpg",
     title: "Shade, Strength, and Finish",
     text: "Custom structures engineered for durability, then installed with a flawless handover.",
+    mobileTitle: "Shade, strength, finish.",
+    mobileText: "Durable structures, beautifully installed.",
   },
 ];
 

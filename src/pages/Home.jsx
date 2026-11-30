@@ -37,8 +37,14 @@ export default function Home() {
             aria-hidden={index !== slide}
           >
             <div className="container hero-copy">
-              <h1>{item.title}</h1>
-              <p>{item.text}</p>
+              <div className="hero-copy-full">
+                <h1>{item.title}</h1>
+                <p>{item.text}</p>
+              </div>
+              <div className="hero-copy-mobile">
+                <h1>{item.mobileTitle ?? item.title}</h1>
+                <p>{item.mobileText ?? item.text}</p>
+              </div>
             </div>
           </div>
         ))}
