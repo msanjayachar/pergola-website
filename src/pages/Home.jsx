@@ -63,17 +63,14 @@ export default function Home() {
 
       <section className="dark-block intro-block">
         <div className="container narrow">
-          <h2>High-Quality Pergolas at Best Prices, Backed by an Unmatched Warranty.</h2>
+          <h2>Premium Pergolas. Built to Last.</h2>
           <p>
-            Experience excellence with one of Bangalore’s leading professional pergola manufacturers
-            and privacy structure fabricators. We deliver superior quality craftsmanship at
-            competitive prices, ensuring exceptional value for your investment. Transform your home
-            with beautifully customized pergolas that enhance your outdoor aesthetics and
-            functionality.
+            Custom pergolas and outdoor structures designed with durable materials, careful
+            craftsmanship, and attention to detail.
           </p>
           <p>
-            We specialize in pergolas, lattice, jali tiles, CNC designs, rafters, and landscape
-            architecture, providing durable, precision-crafted solutions tailored to your needs.
+            From pergolas and lattice to CNC designs and landscape structures, we create practical
+            outdoor spaces tailored to your home.
           </p>
         </div>
       </section>
@@ -82,21 +79,12 @@ export default function Home() {
         <div className="container">
           <h2>Crafting Exceptional Outdoor Spaces</h2>
           <p>
-            Pergola Masters.in is a leading name in premium pergola manufacturing and outdoor
-            fabrication solutions, delivering excellence through precision, quality, and innovation.
-            With years of expertise and a dedicated team of skilled professionals, we specialize in
-            designing and fabricating customized pergolas, lattice structures, CNC works, and
-            landscape enhancements that elevate outdoor living spaces. From concept to completion, we
-            focus on superior craftsmanship, durable materials, and modern aesthetics to create
-            functional and visually stunning environments. Trusted by architects, engineers, builders,
-            and thousands of satisfied clients, Pergola Masters.in transforms ordinary spaces into
-            extraordinary outdoor experiences.
+            We design and build customized pergolas, lattice structures, CNC works, and landscape
+            enhancements that make outdoor spaces more comfortable, functional, and beautiful.
           </p>
           <p>
-            Our in-house architect carefully develops the design to ensure it aligns with both
-            aesthetics and functionality. Once the design is finalized, the structural framework and
-            technical aspects are planned and provided by a qualified structural engineer, ensuring
-            strength, stability, and long-lasting safety for the entire structure.
+            Our architect and structural engineer work together to balance aesthetics, strength, and
+            long-term safety—from the first design through installation.
           </p>
         </div>
       </section>
