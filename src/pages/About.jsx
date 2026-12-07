@@ -26,7 +26,7 @@ const reasons = [
 export default function About() {
   return (
     <>
-      <PageHero title="About Us" crumb="About" image="/images/work/red-tile-roof.jpg" />
+      <PageHero title="About Us" crumb="About" image="/images/services/pergola-mangalore/image-01.webp" />
 
       <section className="hex-panel">
         <div className="container about-copy">
@@ -86,7 +86,7 @@ export default function About() {
       <section className="why">
         <div className="container why-grid">
           <div className="why-visual">
-            <img src="/images/work/garden-gazebo.jpg" alt="Garden gazebo with a shingle roof and built-in benches" />
+            <img src="/images/services/pergola-shingles/image-01.webp" alt="Red architectural shingle roof on a pergola" />
             <div className="call-card">
               <span>Call Us</span>
               <a href="tel:+918971738777">{PHONE_PRIMARY.replace(/\s/g, "")}</a>
