@@ -154,7 +154,7 @@ export const services = [
     slug: "extension",
     nav: "Extensions",
     title: "Extension",
-    image: "/images/services/pergola-glass/image-02.webp",
+    image: "/images/services/extension-corridors/image-01.webp",
     summary:
       "Structural overhangs designed to shield your home from harsh sunlight and rain while enhancing exterior aesthetics. They improve comfort and provide weather protection.",
     lead: "Designed to keep your home comfortable and protected, our extensions block driving rain and harsh sunlight while adding a stylish touch to the exterior. They bring together elegance and practicality, with covers crafted for windows, doors, corridors, and side yards.",
@@ -267,7 +267,7 @@ export const services = [
     slug: "ceilings",
     nav: "Ceiling",
     title: "Ceilings",
-    image: "/images/services/pergola-cnc/image-03.webp",
+    image: "/images/services/ceilings-hpl/image-04.webp",
     summary:
       "Stylish and durable ceiling solutions designed to enhance interior aesthetics while providing structural strength, insulation, and a refined finish for residential and commercial spaces.",
     lead: "Upgrade interiors and exteriors with VOX, ACP, and HPL ceilings. Each system is planned to complement the space while improving insulation, protection, and finish — for homes, villas, showrooms, offices, and industrial units.",
